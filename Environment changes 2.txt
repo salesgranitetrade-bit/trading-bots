@@ -1,0 +1,14 @@
+# Terminal Environment Changes
+
+## Extension: ms-python.python
+
+Enables `python.terminal.shellIntegration.enabled` by modifying `PYTHONSTARTUP` and `PYTHON_BASIC_REPL`
+
+- `PYTHONSTARTUP=c:\Users\Matth\AppData\Roaming\Code\User\globalStorage\ms-python.python\pythonrc.py`
+- `PYTHON_BASIC_REPL=1`
+
+## Extension: GitHub.copilot-chat
+
+Enables use of `copilot-debug` and `copilot` commands in the terminal
+
+- `PATH=c:\Users\Matth\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\Matth\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;${env:PATH}`
